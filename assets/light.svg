@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 379" width="880" height="379" role="img" aria-label="Gaida, 2nd-year CS student at UBC. Building a study app for people who doomscroll, learning ML basics and fine-tuning small models, quant dev at UBC Trading Group. Beside it, a quiet beach.">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;font-size:16px}
+.h{fill:#1a7f37;font-weight:700}.k{fill:#953800}.v{fill:#1f2328}
+.r{animation:in .4s ease-out backwards}
+@keyframes in{from{opacity:0;transform:translateX(-8px)}}
+.sw{animation:sw 7s ease-in-out infinite alternate}@keyframes sw{from{transform:rotate(-2.5deg)}to{transform:rotate(3deg)}}
+.bo{animation:bo 5s ease-in-out infinite alternate}@keyframes bo{from{transform:translateY(-1.5px) rotate(-2deg)}to{transform:translateY(2px) rotate(2.5deg)}}
+.wv{animation:wv 6s ease-in-out infinite alternate}.w2{animation-duration:8s;animation-direction:alternate-reverse}@keyframes wv{from{transform:translateX(-14px)}to{transform:translateX(14px)}}
+.ti{animation:ti 7s ease-in-out infinite alternate}@keyframes ti{from{transform:translateY(-5px)}to{transform:translateY(6px)}}
+.cl{animation:cl 40s linear infinite alternate}@keyframes cl{from{transform:translateX(-18px)}to{transform:translateX(50px)}}
+.st{animation:st 3.5s ease-in-out infinite alternate}.s2{animation-delay:-2s}@keyframes st{from{opacity:.35}to{opacity:1}}
+.fi{animation:fi .7s ease-in-out infinite alternate}@keyframes fi{from{transform:scale(1,.9)}to{transform:scale(.92,1.1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="879" height="378" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<defs><linearGradient id="a" x2="0" y2="1"><stop offset="0.0" stop-color="#ff8f70"/><stop offset="0.5" stop-color="#ffb877"/><stop offset="1.0" stop-color="#ffe3a8"/></linearGradient><linearGradient id="b" x2="0" y2="1"><stop offset="0.0" stop-color="#3fb6c4"/><stop offset="1.0" stop-color="#1f8fa8"/></linearGradient><clipPath id="c"><path d="M290 1V378H12.5Q1 378 1 366V12.5Q1 1 12.5 1Z"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="290" height="214" fill="url(#a)"/><circle cx="112" cy="186" r="38" fill="#fff3c4"/><circle cx="112" cy="186" r="58" fill="#fff3c4" opacity=".18"/><g class="cl" fill="#fff" opacity=".75"><path d="M30 72q2-13 16-12q7-13 21-7q13-3 15 9q12 0 12 10z"/><path d="M168 118q2-9 12-8q6-9 16-4q10-1 11 6q9 0 9 6z" opacity=".8"/></g>
+<rect y="212" width="290" height="100" fill="url(#b)"/><g class="wv" fill="#fff3c4" opacity=".55"><rect x="83.0" y="217" width="58" height="3" rx="1.5"/><rect x="92.0" y="226" width="40" height="3" rx="1.5"/><rect x="88.0" y="235" width="48" height="3" rx="1.5"/><rect x="99.0" y="244" width="26" height="3" rx="1.5"/><rect x="96.0" y="253" width="32" height="3" rx="1.5"/><rect x="104.0" y="262" width="16" height="3" rx="1.5"/></g>
+<g transform="translate(52 228)"><g class="bo"><path d="M-17 0H17L11 8H-11Z" fill="#5a3a3a"/><path d="M-1 -3V-36L-17 -3Z" fill="#fff"/><path d="M2 -3V-30L15 -3Z" fill="#ef5b5b"/></g></g><g class="wv w2" stroke="#ffffff" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"><path d="M150 236h22M196 250h30M20 252h18M90 268h26M176 272h20"/></g>
+<g class="ti"><path d="M-20 296Q40 274 110 288T310 276V420H-20Z" fill="#ffffff" opacity=".85"/><path d="M-20 302Q40 280 110 294T310 282V420H-20Z" fill="#e3b878"/></g>
+<path d="M-20 316Q50 296 130 306T310 296V420H-20Z" fill="#f6d79b"/><ellipse cx="100" cy="347" rx="52" ry="5" fill="#c99b5c" opacity=".5"/><path d="M96 262L106 346" stroke="#fff" stroke-width="4" stroke-linecap="round"/><g transform="translate(96 262) rotate(-7)"><path d="M-50 26Q-44 -10 0 -12Q44 -10 50 26Z" fill="#ef5b5b"/><path d="M-26 26Q-22 -8 0 -12Q22 -8 26 26Z" fill="#fff"/><path d="M-9 26Q-8 -6 0 -12Q8 -6 9 26Z" fill="#ef5b5b"/></g><path d="M48 326L66 343H94" stroke="#2f7f95" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 345Q262 230 218 128L226 125Q276 226 268 349Z" fill="#5a3a3a"/><g transform="translate(221 126)"><g class="sw" fill="#5a3a3a"><path transform="rotate(8) scale(0.95)" d="M0 0Q34 -34 82 8Q66 -3 58 4Q50 -9 42 -1Q34 -12 26 -3Q14 -8 0 0Z"/><path transform="rotate(-28) scale(0.9)" d="M0 0Q34 -34 82 8Q66 -3 58 4Q50 -9 42 -1Q34 -12 26 -3Q14 -8 0 0Z"/><path transform="rotate(48) scale(0.85)" d="M0 0Q34 -34 82 8Q66 -3 58 4Q50 -9 42 -1Q34 -12 26 -3Q14 -8 0 0Z"/><path transform="rotate(-70) scale(0.75)" d="M0 0Q34 -34 82 8Q66 -3 58 4Q50 -9 42 -1Q34 -12 26 -3Q14 -8 0 0Z"/><g transform="scale(-1 1)"><path transform="rotate(4) scale(1.05)" d="M0 0Q34 -34 82 8Q66 -3 58 4Q50 -9 42 -1Q34 -12 26 -3Q14 -8 0 0Z"/><path transform="rotate(-34) scale(0.95)" d="M0 0Q34 -34 82 8Q66 -3 58 4Q50 -9 42 -1Q34 -12 26 -3Q14 -8 0 0Z"/><path transform="rotate(42) scale(0.9)" d="M0 0Q34 -34 82 8Q66 -3 58 4Q50 -9 42 -1Q34 -12 26 -3Q14 -8 0 0Z"/></g><circle cx="-5" cy="7" r="6"/><circle cx="7" cy="8" r="6"/></g></g></g><path d="M290 1V378" stroke="#d0d7de"/>
+<g class="r" style="animation-delay:0.15s"><text x="318" y="52" class="h">gaida@ubc</text><path d="M417 47H848" stroke="#d0d7de"/></g>
+<g class="r" style="animation-delay:0.24s"><text x="318" y="79" class="k">Role</text><text x="436" y="79" class="v">2nd-year CS @ UBC, class of 2029</text></g>
+<g class="r" style="animation-delay:0.33s"><text x="318" y="106" class="k">Based</text><text x="436" y="106" class="v">Vancouver, from Indonesia</text></g>
+<g class="r" style="animation-delay:0.42s"><text x="318" y="145" class="h">right now</text><path d="M417 140H848" stroke="#d0d7de"/></g>
+<g class="r" style="animation-delay:0.51s"><text x="318" y="172" class="k">Building</text><text x="436" y="172" class="v">a study app for people who doomscroll</text></g>
+<g class="r" style="animation-delay:0.60s"><text x="318" y="199" class="k">Learning</text><text x="436" y="199" class="v">ML basics, fine-tuning small models</text></g>
+<g class="r" style="animation-delay:0.69s"><text x="318" y="226" class="k">Quant dev</text><text x="436" y="226" class="v">UBC Trading Group</text></g>
+<g class="r" style="animation-delay:0.78s"><text x="318" y="253" class="k">Web lead</text><text x="436" y="253" class="v">GISAU</text></g>
+<g class="r" style="animation-delay:0.87s"><text x="318" y="292" class="h">stack</text><path d="M378 287H848" stroke="#d0d7de"/></g>
+<g class="r" style="animation-delay:0.96s"><text x="318" y="319" class="k">Languages</text><text x="436" y="319" class="v">TypeScript, Python, JavaScript, Kotlin</text></g>
+<g class="r" style="animation-delay:1.05s"><text x="318" y="346" class="k">Web</text><text x="436" y="346" class="v">React, Express, FastAPI, Supabase</text></g>
+</svg>
