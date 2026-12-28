@@ -1,14 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg">
-  <img src="./assets/light.svg" width="100%" alt="Gaida, 2nd-year CS student at UBC. Building a study app for people who doomscroll, learning ML basics and fine-tuning small models, quant dev at UBC Trading Group.">
+  <img src="./assets/light.svg" width="100%" alt="Gaida, 2nd-year CS student at UBC, class of 2029, in Vancouver, from Indonesia. Building a study app that also helps you stop doomscrolling: it nudges you instead of locking you out. Learning machine learning from the basics up, then fine-tuning a small model to spot Indonesian scam texts. Quant dev at UBC Trading Group. Web lead at GISAU, UBC's Indonesian student association. Stack: TypeScript, Python, JavaScript, Kotlin, React, Express, FastAPI, Supabase.">
 </picture>
-
-### What I'm working on
-
-- **Building a study app that also helps you stop doomscrolling.** You start a focus session, and if you drift to Instagram or go over your limit, it gives you a small nudge instead of locking you out. Android, made with my UBC eProjects team.
-- **Learning machine learning from the basics up.** Starting with how a small GPT works, then fine-tuning a small model to spot scam messages in Indonesian.
-- **Quant dev at UBC Trading Group.** I work on our trading simulator, which runs algorithmic trading competitions.
-- **Lead web developer at GISAU**, UBC's Indonesian student association.
 
 ### Things I've helped build
 
